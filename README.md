@@ -1,7 +1,5 @@
 # Siftly
 
-## Description
-
 **Siftly** is an AI-powered tool designed to query and retrieve relevant documents across various file formats, including PDFs, text files, CSVs, Excel spreadsheets, and images.
 
 ### Supported Document Formats
